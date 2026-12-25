@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>حساب‌یار | نرم‌افزار حسابداری ابری برای کسب‌وکارهای ایرانی</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root { --bg:#F4F4F2; --surface:#FFFFFF; --inverse:#0A0A0A; --text:#0A0A0A; --muted:#6B6B6B; --stroke:#E2E2E0; }
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:'Vazirmatn',system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.7}
+    .container{max-width:1100px;margin:0 auto;padding:0 24px}
+    header{padding:20px 0;background:var(--surface);border-bottom:1px solid var(--stroke)}
+    nav{display:flex;justify-content:space-between;align-items:center}
+    .logo{font-weight:800;font-size:1.4rem}
+    .btn{display:inline-block;background:var(--inverse);color:#F4F4F2;padding:12px 28px;border-radius:8px;text-decoration:none;font-weight:600}
+    .hero{padding:100px 0;text-align:center}
+    .hero h1{font-size:3.2rem;font-weight:800;margin-bottom:16px;line-height:1.15}
+    .hero p{font-size:1.2rem;color:var(--muted);max-width:640px;margin:0 auto 40px}
+    section{padding:72px 0}
+    .section-title{text-align:center;font-size:2rem;font-weight:700;margin-bottom:40px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px}
+    .card{background:var(--surface);border:1px solid var(--stroke);border-radius:12px;padding:28px}
+    footer{padding:40px 0;text-align:center;border-top:1px solid var(--stroke);color:var(--muted)}
+    @media(max-width:640px){.hero h1{font-size:2.2rem}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <div class="logo">حساب‌یار</div>
+        <a href="#pricing" class="btn">شروع رایگان</a>
+      </nav>
+    </div>
+  </header>
+  <section class="hero">
+    <div class="container">
+      <h1>حسابداری ساده، دقیق و کاملاً فارسی برای کسب‌وکار شما</h1>
+      <p>فاکتور، مالیات، گزارش‌های مالی و مدیریت جریان نقدی در یک پلتفرم ابری. بدون نیاز به دانش حسابداری پیچیده.</p>
+      <a href="#pricing" class="btn">۱۴ روز رایگان امتحان کنید</a>
+    </div>
+  </section>
+  <section>
+    <div class="container">
+      <h2 class="section-title">چرا حساب‌یار؟</h2>
+      <div class="grid">
+        <div class="card"><h3>فاکتور رسمی</h3><p>صدور فاکتور با کد اقتصادی و شناسه ملی. سازگار با سامانه‌های مالیاتی ایران.</p></div>
+        <div class="card"><h3>گزارش لحظه‌ای</h3><p>داشبورد سود و زیان، ترازنامه و جریان نقدی به‌روز.</p></div>
+        <div class="card"><h3>همکاری تیمی</h3><p>دسترسی حسابدار، مدیر و کارمند با سطوح دسترسی متفاوت.</p></div>
+        <div class="card"><h3>پشتیبانی فارسی</h3><p>تیم پشتیبانی در ساعات اداری تهران. مستندات کامل به فارسی.</p></div>
+      </div>
+    </div>
+  </section>
+  <section id="pricing">
+    <div class="container">
+      <h2 class="section-title">پلن‌ها</h2>
+      <div class="grid">
+        <div class="card" style="text-align:center"><h3>رایگان</h3><p style="font-size:2rem;font-weight:700;margin:16px 0">۰ تومان</p><p>تا ۵۰ فاکتور در ماه</p></div>
+        <div class="card" style="text-align:center;border:2px solid var(--inverse)"><h3>حرفه‌ای</h3><p style="font-size:2rem;font-weight:700;margin:16px 0">۲۹۰ هزار</p><p>نامحدود + گزارش‌های پیشرفته</p><a href="#" class="btn" style="margin-top:16px">انتخاب</a></div>
+        <div class="card" style="text-align:center"><h3>سازمانی</h3><p style="font-size:2rem;font-weight:700;margin:16px 0">سفارشی</p><p>چند شرکت + API</p></div>
+      </div>
+    </div>
+  </section>
+  <footer>
+    <div class="container">حساب‌یار — ساخته شده برای کسب‌وکارهای ایرانی. © ۱۴۰۵</div>
+  </footer>
+</body>
+</html>
